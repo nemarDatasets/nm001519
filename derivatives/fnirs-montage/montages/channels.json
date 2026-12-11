@@ -1,0 +1,62 @@
+{
+  "x": {
+    "Description": "channel midpoint (mean of source and detector positions), fsaverage MRI x",
+    "Units": "mm"
+  },
+  "y": {
+    "Description": "channel midpoint, fsaverage MRI y",
+    "Units": "mm"
+  },
+  "z": {
+    "Description": "channel midpoint, fsaverage MRI z",
+    "Units": "mm"
+  },
+  "name": {
+    "Description": "channel name, verbatim from the recordings' channels.tsv (v18: one table per distinct list of channel names among the recordings of a montage)"
+  },
+  "source": {
+    "Description": "source as named in montages/<positions_id>_optodes.tsv (SNIRF source label, else S<index>); v25: the optode at the SNIRF measurementList sourceIndex of this channel (never a match of label text)"
+  },
+  "detector": {
+    "Description": "detector as named in montages/<positions_id>_optodes.tsv (SNIRF label, else D<index>); v25: the optode at the SNIRF measurementList detectorIndex of this channel"
+  },
+  "source_channels_tsv": {
+    "Description": "source name verbatim from the recording's channels.tsv"
+  },
+  "detector_channels_tsv": {
+    "Description": "detector name verbatim from the recording's channels.tsv"
+  },
+  "type": {
+    "Description": "channel type, verbatim from channels.tsv"
+  },
+  "wavelength_nominal": {
+    "Description": "nominal wavelength, verbatim from channels.tsv",
+    "Units": "nm"
+  },
+  "chromophore": {
+    "Description": "hbo, hbr or hbt for NIRSCWHBO/NIRSCWHBR/NIRSCWHBT channels; n/a otherwise"
+  },
+  "nearest_1005": {
+    "Description": "standard 10-05 position (MNE make_standard_montage(\"standard_1005\"), which MNE 1.13 maps to colin27_1005 in fsaverage MRI coordinates) nearest to the channel midpoint"
+  },
+  "nearest_1005_mm": {
+    "Description": "distance from the channel midpoint to nearest_1005 (the midpoint lies below the scalp, so this is a few mm even for a channel centred on that position)",
+    "Units": "mm"
+  },
+  "sd_distance_mm": {
+    "Description": "source-detector distance. From the recording's own positions (SNIRF 3D, else 2D, else constant-z 3D) only in a unit that passes the head-scale check (median nearest source-detector distance 10-60 mm, or 5-10 mm for dense montages whose median channel is 10-60 mm, and at most half of the channels below 15 mm, with the declared LengthUnit or, when exactly one factor of 10 passes, that factor); otherwise from the template-placed (fsaverage) positions of this derivative. See sd_distance_provenance.",
+    "Units": "mm"
+  },
+  "sd_distance_kind": {
+    "Description": "3D, 2D, 3D-zconst (the recording's own positions), source-file-* (T6 source probe file), template (fsaverage positions of this derivative) or none"
+  },
+  "sd_distance_provenance": {
+    "Description": "\"recording positions, LengthUnit <u>\"; \"recording positions, unit inferred from head scale: ...\" (LengthUnit corrected by a factor of 10); or \"template (...)\" when no physical unit passes the head-scale check"
+  },
+  "short_channel": {
+    "Description": "true when sd_distance_mm < 15 mm in a physical unit that passed the head-scale check; n/a for template distances"
+  },
+  "provenance_tier": {
+    "Description": "how the position was obtained: T1 MNI/Talairach as reported, T2 landmark-defined head frame registered to fsaverage, T3 standard 10-05 label placed at the template position, T4 undocumented-frame 3D fitted heuristically, T5 2D layout projected heuristically, T6 source probe file; \"-heuristic\" marks positions that are not a measured or reported location"
+  }
+}

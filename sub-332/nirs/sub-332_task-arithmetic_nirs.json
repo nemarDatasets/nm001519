@@ -1,0 +1,52 @@
+{
+  "TaskName": "arithmetic",
+  "SamplingFrequency": 10.0,
+  "NIRSChannelCount": 32,
+  "NIRSSourceOptodeCount": 10,
+  "NIRSDetectorOptodeCount": 8,
+  "RecordingDuration": 1440.7,
+  "RecordingType": "continuous",
+  "Manufacturer": "Hitachi",
+  "ManufacturersModelName": "ETG-4000",
+  "FactsProvenance": {
+    "wavelengths": {
+      "Value": [
+        695.0,
+        830.0
+      ],
+      "Confidence": "stated",
+      "Source": "release SNIRF files life-neuro_NNN.snirf /nirs/probe/wavelengths (all 148 files); paper Artemenko & Avcil 2026 (PLOS ONE, doi:10.1371/journal.pone.0353139), Methods 'fNIRS data acquisition'",
+      "Quote": "probe/wavelengths [695. 830.]; paper: \"This fNIRS device uses wavelengths of 695 ± 20 nm and 830 ± 20 nm as light sources\"",
+      "Note": "the registered report protocol (Artemenko 2021, doi:10.1371/journal.pone.0256232) states the same"
+    },
+    "sampling_frequency": {
+      "Value": 10.0,
+      "Confidence": "stated",
+      "Source": "paper Methods 'fNIRS data acquisition'; release SNIRF /nirs/data1/time (median step 0.1 s in all 148 files)",
+      "Quote": "\"a sampling rate of 10 Hz\"",
+      "Note": "SNIRF metaDataTags TimeUnit reads 'unknown'; the time vectors (0, 0.1, 0.2, ... s; recordings of 1264-4579 s) agree with 10 Hz in s"
+    },
+    "device": {
+      "Value": "Hitachi ETG-4000 Optical Topography System (continuous wave), 10 sources and 8 detectors, 30 mm inter-optode distance, Brain Products cap",
+      "Confidence": "paper",
+      "Source": "paper Artemenko & Avcil 2026, Methods 'fNIRS data acquisition'",
+      "Quote": "\"The fNIRS data was acquired using the continuous wave ETG-4000 Optical Topography System (Hitachi Medical Corporation, Tokyo, Japan) ... The optodes (10 sources and 8 detectors) were embedded in a cap (Brain Products GmbH, Herrsching, Germany) with an inter-optode distance of 30 mm.\"",
+      "Note": "the release SNIRF files were written by Homer3 (metaDataTags AppName snirf-homer3); they have 10 sources and 8 detectors as in the paper"
+    },
+    "channel_kinds": {
+      "Value": "raw CW light intensity (SNIRF dataType 1, NIRSCWAMPLITUDE), one channel per source-detector pair and wavelength (16 pairs x 2 wavelengths = 32); values unchanged from the release SNIRF files",
+      "Confidence": "stated",
+      "Source": "release SNIRF measurementList dataType (1 in all 32 entries of every file); release METADATA.md; release analysis script life-neuro_analysis_neuro_script.m",
+      "Quote": "METADATA.md: \"life-neuro_XXX.snirf = data files including raw fNIRS data per participant\"; script: \"%% convert data to optical density changes (dOD) j = nirs.modules.OpticalDensity;\" then \"j = nirs.modules.BeerLambertLaw;\"",
+      "Note": "unit not stated (ETG-4000 raw output): values lie between -5.0 and 4.9998 over the 148 files (median per-file mean about 2.2), largest value 4.9998 in 46 files (saturation ceiling); 53 files hold values <= 0"
+    },
+    "layout": {
+      "Value": "16 source-detector channels in two probesets (left and right hemisphere, 8 channels each) over frontal and parietal areas, same pairs in every file",
+      "Confidence": "stated",
+      "Source": "release SNIRF measurementList (16 source-detector pairs x 2 wavelengths, identical in all 148 files); release analysis script; paper Fig 1",
+      "Quote": "script: \"amplitude = zeros(size(hbBlockAverage,1),16,4); % number of subjects, 16 channels, 4 conditions\"; paper Fig 1: \"fNIRS probesets covering frontal and parietal areas of the left and right hemispheres. The probesets were fixed at P3/P4 and oriented towards F3/F4\"",
+      "Note": "8 pairs per probeset from the SNIRF link list (sources 1-5 / detectors 1-4 at negative x, sources 6-10 / detectors 5-8 at positive x); the paper text reads \"The probesets consisted of 4 parietal channels (IPS, SMG, AG) and 5 frontal channels (MFG, IFG) per hemisphere\" (9 per hemisphere), while the released files and the authors' script hold 16 channels. SNIRF optode positions are a schematic flat grid (z = 0), not head positions; the paper's channel-to-region mapping is in the release probeset PDF"
+    }
+  },
+  "CapManufacturer": "Brain Products"
+}

@@ -1,0 +1,42 @@
+{
+  "Name": "Data and analysis of behavioral and fNIRS data on arithmetic across the lifespan",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Artemenko, Christina",
+    "Avcil, Mine"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.23668/psycharchives.21611",
+    "https://www.psycharchives.org/jspui/handle/20.500.12034/16994",
+    "https://doi.org/10.1371/journal.pone.0353139"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "91855c465f",
+      "CodeURL": "https://github.com/nemarDatasets/nm000914/tree/main/code",
+      "Description": "Conversion of the public release to BIDS-NIRS"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://www.psycharchives.org/jspui/handle/20.500.12034/16994",
+      "DOI": "10.23668/psycharchives.21611",
+      "Version": "1"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1371/journal.pone.0353139).",
+  "EthicsApprovals": [
+    "The study was approved by the Ethics Committee for Psychological Research of the University of Tuebingen"
+  ],
+  "Funding": [
+    "German Research Foundation, 468460838",
+    "Institutional Strategy of the University of Tuebingen, Deutsche Forschungsgemeinschaft, ZUK 63",
+    "German Research Foundation, 513458453, AR 1500/2-1",
+    "LEAD Graduate School & Research Network, GSC1028",
+    "Baden-Wuerttemberg Ministry of Science, Research and the Arts"
+  ],
+  "Version": "1.0.0"
+}

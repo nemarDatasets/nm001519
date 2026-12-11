@@ -1,0 +1,28 @@
+{
+  "NIRSCoordinateSystem": "fsaverage",
+  "NIRSCoordinateUnits": "mm",
+  "NIRSCoordinateSystemDescription": "fsaverage MRI (FreeSurfer surface RAS) coordinates in millimetres. fsaverage's talairach.xfm is the identity, so these are also MNI305 coordinates; MNI152 coordinates reported by a source were used as reported (MNI152 and MNI305 differ by a few millimetres).",
+  "NIRSCoordinateProcessingDescription": "T5: heuristic: 2D layout placed at the anchors the paper states (T5 anchored, paper anchors; geomd0_v41): sourcePos2D/detectorPos2D, physical scale: 1 mm of layout = 1 mm of arc (LengthUnit mm); left set (9 optodes: S1-S5, D1-D4; 3 optode columns): the point between its middle and medial columns at the bottom row (midpoint of channel S2-D3) at anchor P3, the line to the top row (midpoint of channel S4-D4, 120 mm) along the scalp towards F3 (turned -15 deg from the meridian frame); right set (9 optodes: S6-S10, D5-D8; 3 optode columns): the point between its middle and medial columns at the bottom row (midpoint of channel S7-D7) at anchor P4, the line to the top row (midpoint of channel S9-D8, 120 mm) along the scalp towards F4 (turned +15 deg from the meridian frame); exponential map of the scalp at each anchor (1 mm of layout = 1 mm along the scalp, +x to the right of +y), projected onto the fsaverage scalp; evidence audit317/paper_montage_1111/evidence/nm000914.json E2 (\"The probesets were fixed at P3/P4 and oriented towards F3/F4\"); the figure's P3/P4 arrow points at the bottom edge of each set just below the bottom channel on the line between the middle and medial optode columns, and its F3/F4 arrow at the top edge above the top channel of that line; the anchored point here is that bottom channel's midpoint; the paper's numbering is matched to the deposit's by count only, so the line is found in the deposit's layout by its shape and each of its ends must be a measured channel",
+  "ProvenanceTier": "T5",
+  "Heuristic": true,
+  "MontageID": "mee80e0fecb5ce94b",
+  "MontageChannels": "montages/mee80e0fecb5ce94b_channels.tsv",
+  "RecordingsDescribed": 1,
+  "MontagesAmongRecordings": 1,
+  "SourceOptodesFile": "sub-334/nirs/sub-334_optodes.tsv",
+  "SourceCoordsystemFile": "sub-334/nirs/sub-334_coordsystem.json",
+  "SourceNIRSCoordinateSystem": "Other",
+  "SourceRecording": "sub-316/nirs/sub-316_task-arithmetic_nirs.snirf",
+  "TransformRecordingUnitsToFsaverageMm": null,
+  "TransformNote": "no single affine (2D layout mapped onto the scalp, or template positions)",
+  "UnitCheck": {
+    "status": "declared",
+    "multiplier": 1.0,
+    "near_median_mm": 30.0,
+    "median_mm": 30.0,
+    "frac_short": 0.0
+  },
+  "SdDistanceProvenance": "recording positions, LengthUnit mm",
+  "FitRMSmm": null,
+  "GeneratedBy": "geomd0_v42"
+}

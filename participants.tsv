@@ -1,0 +1,149 @@
+participant_id	group	age	gender
+sub-103	children	8.83	male
+sub-104	children	8.92	female
+sub-105	children	8.92	male
+sub-106	children	8.83	female
+sub-107	children	10.5	male
+sub-108	children	8.92	male
+sub-109	children	9.42	female
+sub-110	children	9.92	male
+sub-111	children	8.83	female
+sub-113	children	9	male
+sub-114	children	8.92	female
+sub-115	children	9.17	female
+sub-116	children	9.5	male
+sub-118	children	9.08	male
+sub-119	children	9.92	male
+sub-120	children	9.83	male
+sub-121	children	9.58	male
+sub-123	children	10.33	male
+sub-124	children	10.25	female
+sub-128	children	10.08	female
+sub-129	children	9.75	male
+sub-130	children	9.58	female
+sub-132	children	8.92	male
+sub-133	children	9.75	female
+sub-134	children	9.08	female
+sub-137	children	10.25	female
+sub-139	children	10.5	female
+sub-141	children	10.5	n/a
+sub-143	children	9.08	female
+sub-144	children	9.17	male
+sub-145	children	9.58	female
+sub-146	children	9.08	female
+sub-149	children	8.83	male
+sub-150	children	10.58	male
+sub-151	children	9.08	male
+sub-152	children	9.5	male
+sub-153	children	9.92	male
+sub-154	children	10.67	male
+sub-157	children	9.58	female
+sub-161	children	8.33	female
+sub-202	younger adults	32	male
+sub-203	younger adults	19.92	female
+sub-204	younger adults	31	male
+sub-205	younger adults	26.25	female
+sub-206	younger adults	19.33	female
+sub-207	younger adults	20.25	male
+sub-208	younger adults	20.58	female
+sub-209	younger adults	20.92	female
+sub-210	younger adults	20.75	male
+sub-211	younger adults	21.5	female
+sub-212	younger adults	19.58	female
+sub-213	younger adults	21.58	female
+sub-214	younger adults	20.42	female
+sub-215	younger adults	27.5	male
+sub-216	younger adults	20.92	female
+sub-218	younger adults	18.5	female
+sub-219	younger adults	22.42	female
+sub-220	younger adults	19.33	female
+sub-221	younger adults	20.67	female
+sub-222	younger adults	18.25	female
+sub-223	younger adults	20.92	female
+sub-224	younger adults	20.58	female
+sub-225	younger adults	24.33	female
+sub-226	younger adults	20.92	female
+sub-227	younger adults	20.17	female
+sub-228	younger adults	20.08	female
+sub-229	younger adults	19.58	female
+sub-230	younger adults	24.83	female
+sub-231	younger adults	27.75	female
+sub-232	younger adults	24.33	female
+sub-233	younger adults	20.5	male
+sub-234	younger adults	18.83	female
+sub-235	younger adults	20.08	female
+sub-236	younger adults	21.5	female
+sub-237	younger adults	20	female
+sub-238	younger adults	21.42	female
+sub-239	younger adults	24.5	female
+sub-240	younger adults	21	female
+sub-241	younger adults	24.83	female
+sub-243	younger adults	23.25	female
+sub-244	younger adults	24	female
+sub-245	younger adults	21.67	female
+sub-246	younger adults	20.92	female
+sub-247	younger adults	19.42	female
+sub-248	younger adults	25.33	male
+sub-249	younger adults	20.75	female
+sub-250	younger adults	23.75	female
+sub-251	younger adults	26	female
+sub-252	younger adults	23	male
+sub-253	younger adults	24.5	female
+sub-254	younger adults	22.25	male
+sub-255	younger adults	24	female
+sub-256	younger adults	23.92	female
+sub-257	younger adults	19	female
+sub-259	younger adults	27.17	female
+sub-260	younger adults	26.5	female
+sub-261	younger adults	21.5	female
+sub-262	younger adults	22.92	female
+sub-301	older adults	61.67	male
+sub-302	older adults	68.42	male
+sub-303	older adults	82.92	male
+sub-304	older adults	73.83	male
+sub-305	older adults	76.5	female
+sub-306	older adults	75.75	female
+sub-307	older adults	71.83	female
+sub-308	older adults	72.92	male
+sub-310	older adults	69.67	female
+sub-312	older adults	66.5	female
+sub-314	older adults	73.83	male
+sub-316	older adults	68.67	male
+sub-317	older adults	67.58	female
+sub-319	older adults	67.58	male
+sub-320	older adults	72.92	male
+sub-321	older adults	69.58	female
+sub-322	older adults	72.5	female
+sub-325	older adults	69.42	male
+sub-326	older adults	62.5	male
+sub-327	older adults	63.67	female
+sub-329	older adults	66	male
+sub-330	older adults	71.08	female
+sub-331	older adults	61.67	male
+sub-332	older adults	66.17	male
+sub-334	older adults	75	male
+sub-335	older adults	63.5	female
+sub-336	older adults	69.5	male
+sub-337	older adults	66.5	female
+sub-338	older adults	67.75	male
+sub-339	older adults	74.17	male
+sub-340	older adults	69.58	female
+sub-342	older adults	73.33	male
+sub-343	older adults	71.17	female
+sub-344	older adults	70.42	female
+sub-345	older adults	70.58	male
+sub-346	older adults	68	female
+sub-347	older adults	63.75	male
+sub-348	older adults	61.83	female
+sub-353	older adults	66.33	female
+sub-354	older adults	68.33	male
+sub-355	older adults	68.83	male
+sub-356	older adults	60.42	male
+sub-357	older adults	61.42	female
+sub-358	older adults	60.08	female
+sub-359	older adults	65.67	female
+sub-360	older adults	82.33	male
+sub-361	older adults	64.92	male
+sub-362	older adults	61.17	male
+sub-363	older adults	67.17	male
+sub-364	older adults	62.17	female
