@@ -1,0 +1,8 @@
+{
+  "qc_passed": true,
+  "dataset_title": "Data and analysis of behavioral and fNIRS data on arithmetic across the lifespan",
+  "modality": "nirs",
+  "n_subjects": 148,
+  "n_recordings": 148,
+  "recording_hours": 75.371556
+}

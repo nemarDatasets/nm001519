@@ -1,0 +1,5 @@
+{
+  "Name": "NeuralReport QC: Data and analysis of behavioral and fNIRS data on arithmetic across the lifespan",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "derivative"
+}
