@@ -1,0 +1,104 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Artemenko, Christina": {
+      "orcid": "0000-0001-5947-7960"
+    },
+    "Avcil, Mine": {
+      "orcid": "0000-0003-3820-2786"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.23668/psycharchives.21611",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0353139",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001519",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001519",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0256232",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "Baden-Wuerttemberg Ministry of Science, Research and the Arts"
+    },
+    {
+      "funder_name": "German Research Foundation",
+      "award_number": "468460838"
+    },
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft",
+      "award_number": "ZUK 63",
+      "award_title": "Institutional Strategy of the University of Tuebingen"
+    },
+    {
+      "funder_name": "German Research Foundation",
+      "award_number": "513458453"
+    },
+    {
+      "funder_name": "LEAD Graduate School & Research Network",
+      "award_number": "GSC1028"
+    }
+  ],
+  "title": "Data and analysis of behavioral and fNIRS data on arithmetic across the lifespan",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "826 MB (149 files)"
+  ],
+  "formats": [
+    ".html",
+    ".json",
+    ".md",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "This dataset contains behavioral and functional near-infrared spectroscopy (fNIRS) recordings from 148 participants performing mental arithmetic tasks. Participants were children, younger adults and older adults, which allows brain activation to be compared across the lifespan, particularly in frontal and parietal regions. The data are converted to BIDS-NIRS (SNIRF) from the original public release.",
+  "methods_description": "fNIRS data were acquired with a continuous-wave Hitachi ETG-4000 Optical Topography System at 10 Hz, using wavelengths of 695 and 830 nm. Ten sources and eight detectors with 30 mm inter-optode distance were embedded in a cap, forming two probesets over left and right frontal and parietal areas and yielding 16 channels. Participants solved arithmetic tasks.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "mental arithmetic"
+    },
+    {
+      "term": "lifespan development"
+    },
+    {
+      "term": "fronto-parietal network"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "children, younger adults and older adults"
+    }
+  ],
+  "source_hash": "1f1f8bfdc949b85f70847ccc63ce1535af2fb23e27903b1a4b3de3d3f7317785"
+}
