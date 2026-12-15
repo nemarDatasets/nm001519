@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data and analysis of behavioral and fNIRS data on arithmetic across the lifespan",
-  "description": "This dataset contains behavioral and functional near-infrared spectroscopy (fNIRS) recordings from 148 participants (children, younger adults and older adults) performing mental arithmetic tasks. It supports a study of whether a developmental fronto-parietal shift in brain activation occurs across the lifespan. Data were acquired with a Hitachi ETG-4000 continuous-wave system and are provided in BIDS-NIRS format as SNIRF files.",
-  "methods_description": "fNIRS data were acquired with a continuous-wave Hitachi ETG-4000 Optical Topography System at 10 Hz using wavelengths of 695 and 830 nm. Ten sources and eight detectors with 30 mm inter-optode distance were placed over frontal and parietal areas of the left and right hemispheres, giving 16 channels. Participants performed an arithmetic task. The original release was converted to BIDS-NIRS (SNIRF).",
+  "description": "A BIDS-NIRS conversion of a continuous-wave fNIRS and behavioral dataset on mental arithmetic in 148 participants across the lifespan: children, younger adults and older adults. Frontal and parietal activation was recorded bilaterally with a Hitachi ETG-4000 at 10 Hz during an arithmetic task. The data support a registered report testing for a developmental fronto-parietal shift in brain activation during mental arithmetic.",
+  "methods_description": "fNIRS data were acquired with a continuous-wave Hitachi ETG-4000 Optical Topography System (wavelengths 695 and 830 nm, 10 Hz sampling). The system used 10 sources and 8 detectors at 30 mm inter-optode distance, in a cap with two probesets over frontal and parietal areas of the left and right hemispheres, fixed at P3/P4 and oriented towards F3/F4. The recordings give 16 source-detector channels.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,12 +28,15 @@
       "term": "fronto-parietal network"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "children"
     },
     {
-      "term": "children, younger adults, older adults"
+      "term": "older adults"
+    },
+    {
+      "term": "Aging",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000375"
     }
   ],
   "related_identifiers": [
@@ -78,7 +81,11 @@
     },
     {
       "funder_name": "German Research Foundation",
-      "award_number": "513458453, AR 1500/2-1"
+      "award_number": "513458453"
+    },
+    {
+      "funder_name": "German Research Foundation",
+      "award_number": "AR 1500/2-1"
     },
     {
       "funder_name": "LEAD Graduate School & Research Network",
@@ -101,5 +108,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "7ca8e977af7d844ad5eb5ec1a75c09fc40f0ef2818b8149c7f29f2aa4aee6192"
+  "source_hash": "4d47cb39516741e94486ff66de152889b03f61d5e2d73d86e20a1f80f46e2b60"
 }
