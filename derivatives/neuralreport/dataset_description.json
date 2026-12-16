@@ -1,5 +1,12 @@
 {
-  "Name": "NeuralReport QC: Data and analysis of behavioral and fNIRS data on arithmetic across the lifespan",
-  "BIDSVersion": "1.9.0",
-  "DatasetType": "derivative"
+  "Name": "NeuralReport Quality Control & Feasibility Report",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "GeneratedBy": [
+    {
+      "Name": "neuralreport",
+      "Version": "0.1.0",
+      "CodeURL": "https://github.com/facebookresearch/neuroai"
+    }
+  ]
 }

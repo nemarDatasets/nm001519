@@ -1,3 +1,6 @@
+1.0.3 2026-12-16
+  - Regenerate 4-file derivatives/neuralreport/ bundle in regular Git.
+
 1.0.2 2026-12-15
   - Verified BIDS metadata and updated CHANGES date for publication.
 
