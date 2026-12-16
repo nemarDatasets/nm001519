@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data and analysis of behavioral and fNIRS data on arithmetic across the lifespan",
-  "description": "A BIDS-NIRS conversion of a continuous-wave fNIRS and behavioral dataset on mental arithmetic in 148 participants across the lifespan: children, younger adults and older adults. Frontal and parietal activation was recorded bilaterally with a Hitachi ETG-4000 at 10 Hz during an arithmetic task. The data support a registered report testing for a developmental fronto-parietal shift in brain activation during mental arithmetic.",
-  "methods_description": "fNIRS data were acquired with a continuous-wave Hitachi ETG-4000 Optical Topography System (wavelengths 695 and 830 nm, 10 Hz sampling). The system used 10 sources and 8 detectors at 30 mm inter-optode distance, in a cap with two probesets over frontal and parietal areas of the left and right hemispheres, fixed at P3/P4 and oriented towards F3/F4. The recordings give 16 source-detector channels.",
+  "description": "A BIDS-NIRS conversion of a continuous-wave fNIRS and behavioral dataset on mental arithmetic across the lifespan. It contains recordings from 148 participants (children, younger adults and older adults) acquired with a Hitachi ETG-4000 at 10 Hz over bilateral frontal and parietal areas. The data support a registered report testing for a developmental fronto-parietal shift in brain activation during arithmetic.",
+  "methods_description": "fNIRS data were acquired with a continuous-wave Hitachi ETG-4000 Optical Topography System (695 and 830 nm wavelengths, 10 Hz sampling) using 10 sources and 8 detectors in a cap with 30 mm inter-optode distance. Probesets were fixed at P3/P4 and oriented towards F3/F4, covering frontal and parietal areas of both hemispheres. Participants performed an arithmetic task, and the original recordings were converted to SNIRF/BIDS-NIRS.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,15 +28,14 @@
       "term": "fronto-parietal network"
     },
     {
-      "term": "children"
-    },
-    {
-      "term": "older adults"
-    },
-    {
-      "term": "Aging",
+      "term": "Child",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000375"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D002648"
+    },
+    {
+      "term": "Aged",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000368"
     }
   ],
   "related_identifiers": [
@@ -84,10 +83,6 @@
       "award_number": "513458453"
     },
     {
-      "funder_name": "German Research Foundation",
-      "award_number": "AR 1500/2-1"
-    },
-    {
       "funder_name": "LEAD Graduate School & Research Network",
       "award_number": "GSC1028"
     }
@@ -108,5 +103,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "4d47cb39516741e94486ff66de152889b03f61d5e2d73d86e20a1f80f46e2b60"
+  "source_hash": "1a3493a6af6a2df6832b84d29a51c29f9b9ee6524cb422c31e9581ac1083ea6a"
 }
