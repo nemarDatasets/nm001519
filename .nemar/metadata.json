@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data and analysis of behavioral and fNIRS data on arithmetic across the lifespan",
-  "description": "A BIDS-NIRS conversion of a continuous-wave fNIRS and behavioral dataset on mental arithmetic across the lifespan. It contains recordings from 148 participants (children, younger adults and older adults) acquired with a Hitachi ETG-4000 at 10 Hz over bilateral frontal and parietal areas. The data support a registered report testing for a developmental fronto-parietal shift in brain activation during arithmetic.",
-  "methods_description": "fNIRS data were acquired with a continuous-wave Hitachi ETG-4000 Optical Topography System (695 and 830 nm wavelengths, 10 Hz sampling) using 10 sources and 8 detectors in a cap with 30 mm inter-optode distance. Probesets were fixed at P3/P4 and oriented towards F3/F4, covering frontal and parietal areas of both hemispheres. Participants performed an arithmetic task, and the original recordings were converted to SNIRF/BIDS-NIRS.",
+  "description": "This dataset contains behavioral and functional near-infrared spectroscopy (fNIRS) recordings from 148 participants (children, younger adults, and older adults) performing mental arithmetic tasks. Data were acquired with a Hitachi ETG-4000 continuous-wave system over frontal and parietal regions of both hemispheres, and are provided in BIDS-NIRS format (SNIRF). The dataset supports investigation of developmental changes in brain activation during arithmetic across the lifespan.",
+  "methods_description": "fNIRS data were acquired with a continuous-wave Hitachi ETG-4000 Optical Topography System at 10 Hz using wavelengths of 695 and 830 nm. Ten sources and eight detectors with 30 mm inter-optode distance were embedded in a cap, forming two probesets over frontal and parietal areas of the left and right hemispheres (16 channels), fixed at P3/P4 and oriented towards F3/F4.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,17 +25,15 @@
       "term": "lifespan development"
     },
     {
-      "term": "fronto-parietal network"
+      "term": "frontoparietal"
     },
     {
-      "term": "Child",
+      "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D002648"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "Aged",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000368"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -83,6 +81,10 @@
       "award_number": "513458453"
     },
     {
+      "funder_name": "German Research Foundation",
+      "award_number": "AR 1500/2-1"
+    },
+    {
       "funder_name": "LEAD Graduate School & Research Network",
       "award_number": "GSC1028"
     }
@@ -103,5 +105,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "1a3493a6af6a2df6832b84d29a51c29f9b9ee6524cb422c31e9581ac1083ea6a"
+  "source_hash": "cdf4ba24a7a386dc2d761eafe8d95f19cc830e1a4b098f4f56a8df3b60e3cd87"
 }
